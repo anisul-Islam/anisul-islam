@@ -102,11 +102,11 @@ I am a passionate computer science teacher. I have been teaching programming lan
 #### 📹 &nbsp; My Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [My YouTube Journey: 0 to 536K | আমার ইউটিউব যাত্রা | Study With Anis](https://www.youtube.com/shorts/7S039YDHCX8)
 - [নব্বইয়ের ছেলেমেয়েরা নববর্ষ কীভাবে কাটাত? মনে আছে? #shorts](https://www.youtube.com/shorts/9SRWFp64Z7I)
 - [C Program Full Course in Bangla Part 9/13 : String and function](https://www.youtube.com/watch?v=77bjzhDQZYA)
 - [C programming Bangla Tutorial 5.253 : Function | Project 4 | Treasure Island Game Part-2](https://www.youtube.com/watch?v=DKnsZY5FPJc)
 - [C programming Bangla Tutorial 5.240 : String | Project 5 | Password Strength Checker](https://www.youtube.com/watch?v=u_AicZUJ8Mw)
-- [C programming Bangla Tutorial 5.239 : String | 2d char array | find longest string](https://www.youtube.com/watch?v=vtUfji35gY0)
 <!-- YOUTUBE:END -->
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hf4k4OWlBfI" target="_blank"><img src="https://img.youtube.com/vi/hf4k4OWlBfI/3.jpg" 
